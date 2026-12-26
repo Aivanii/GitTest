@@ -2,6 +2,7 @@
   "source_archive": "North_Theminus_Conservative_Compact_Permadeath_v10_PHEANOX_DEAD.rws.zip",
   "source_save_member": "North_Theminus_Conservative_Compact_Permadeath_v10_PHEANOX_DEAD.rws",
   "repaired_save": "North_Theminus_Conservative_Compact_Permadeath_v10_PHEANOX_DEAD_REPAIRED.rws",
+  "game_tick": 52894491,
   "pawn_records": 2229,
   "unique_pawn_ids": 2229,
   "direct_relations_before": 1218,
@@ -14,11 +15,6 @@
       "owner_pawn_id": "Human1090732",
       "relation": "Fiance",
       "missing_pawn_id": "Human4652834"
-    },
-    {
-      "owner_pawn_id": "Human4453383",
-      "relation": "Spouse",
-      "missing_pawn_id": "Human4592136"
     },
     {
       "owner_pawn_id": "Human269256",
@@ -64,8 +60,96 @@
       "owner_pawn_id": "Human3117161",
       "relation": "ExLover",
       "missing_pawn_id": "Human4599671"
+    },
+    {
+      "owner_pawn_id": "Human4453383",
+      "relation": "Spouse",
+      "missing_pawn_id": "Human4592136"
     }
   ],
-  "repaired_rws_bytes": 76329977,
-  "repaired_zip_bytes": 7433082
+  "failed_kill_events_in_log": 7,
+  "failed_kill_pawns_normalized": 6,
+  "death_results": [
+    {
+      "id": "AEXP_GermanShepherd4373937",
+      "log_name": "AEXP_GermanShepherd4373937",
+      "source_bucket": "mapPawn",
+      "name_in_save": "",
+      "pawn_def": "AEXP_GermanShepherd",
+      "map_position": "(94, 0, 102)",
+      "corpse_created": true,
+      "torso_missing_part_added": false,
+      "health_state": "Dead"
+    },
+    {
+      "id": "Human4529535",
+      "log_name": "Bormar",
+      "source_bucket": "pawnsMothballed",
+      "name_in_save": "Beaver Bormar",
+      "pawn_def": "Human",
+      "map_position": "(106, 0, 68)",
+      "corpse_created": false,
+      "torso_missing_part_added": false,
+      "health_state": "Dead"
+    },
+    {
+      "id": "Human2729821",
+      "log_name": "Rysheott",
+      "source_bucket": "pawnsMothballed",
+      "name_in_save": "Fyytt Rysheott",
+      "pawn_def": "Human",
+      "map_position": "(83, 0, 49)",
+      "corpse_created": false,
+      "torso_missing_part_added": false,
+      "health_state": "Dead"
+    },
+    {
+      "id": "LabradorRetriever4632935",
+      "log_name": "LabradorRetriever4632935",
+      "source_bucket": "mapPawn",
+      "name_in_save": "",
+      "pawn_def": "LabradorRetriever",
+      "map_position": "(143, 0, 154)",
+      "corpse_created": true,
+      "torso_missing_part_added": false,
+      "health_state": "Dead"
+    },
+    {
+      "id": "Human65854",
+      "log_name": "Asdus",
+      "source_bucket": "pawnsMothballed",
+      "name_in_save": "Asdus Kospynus",
+      "pawn_def": "Human",
+      "map_position": "(47, 0, 125)",
+      "corpse_created": false,
+      "torso_missing_part_added": false,
+      "health_state": "Dead"
+    },
+    {
+      "id": "Human4767068",
+      "log_name": "Rok Kefox",
+      "source_bucket": "mapPawn",
+      "name_in_save": "Rok Kefox",
+      "pawn_def": "Human",
+      "map_position": "(125, 0, 196)",
+      "corpse_created": true,
+      "torso_missing_part_added": true,
+      "health_state": "Dead"
+    }
+  ],
+  "sissy": "No Pawn record exists in map or world-pawn buckets; no synthetic pawn/corpse created.",
+  "unspawned_world_pawns_not_given_map_corpses": [
+    "Human4529535",
+    "Human2729821",
+    "Human65854"
+  ],
+  "additional_candidate_left_unchanged": {
+    "pawn_id": "Kiiro_Race2761164",
+    "name": "Siloh Kerli",
+    "reason": "One missing right lung is recorded, but there is no failed-kill event for this pawn in debugLog.txt."
+  },
+  "corpse_count": 40,
+  "bad_corpse_references": 0,
+  "repaired_rws_bytes": 76313532,
+  "repaired_zip_bytes": 7428831
 }
