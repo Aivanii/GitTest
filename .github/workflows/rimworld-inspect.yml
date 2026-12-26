@@ -27,6 +27,7 @@ jobs:
                   raise RuntimeError("No save member found in archive: " + repr(names))
               name = max(candidates, key=lambda n: z.getinfo(n).file_size)
               data = z.read(name)
+              member_size = len(data)
           decoded_by = "plain"
           if data.startswith(b"\\x1f\\x8b"):
               data = gzip.decompress(data)
@@ -43,7 +44,7 @@ jobs:
           summary = {
               "archive_members": names,
               "selected_member": name,
-              "selected_member_size": len(z.read(name)),
+              "selected_member_size": member_size,
               "xml_size": len(data),
               "decoded_by": decoded_by,
               "root_tag": root.tag,
