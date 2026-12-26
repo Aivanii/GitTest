@@ -1,0 +1,71 @@
+{
+  "source_archive": "North_Theminus_Conservative_Compact_Permadeath_v10_PHEANOX_DEAD.rws.zip",
+  "source_save_member": "North_Theminus_Conservative_Compact_Permadeath_v10_PHEANOX_DEAD.rws",
+  "repaired_save": "North_Theminus_Conservative_Compact_Permadeath_v10_PHEANOX_DEAD_REPAIRED.rws",
+  "pawn_records": 2229,
+  "unique_pawn_ids": 2229,
+  "direct_relations_before": 1218,
+  "removed_unresolved_relations": 11,
+  "direct_relations_after": 1207,
+  "unresolved_relations_after": 0,
+  "verified_pawn_mechanoid_links_preserved": 4,
+  "removed_relations": [
+    {
+      "owner_pawn_id": "Human1090732",
+      "relation": "Fiance",
+      "missing_pawn_id": "Human4652834"
+    },
+    {
+      "owner_pawn_id": "Human4453383",
+      "relation": "Spouse",
+      "missing_pawn_id": "Human4592136"
+    },
+    {
+      "owner_pawn_id": "Human269256",
+      "relation": "ExLover",
+      "missing_pawn_id": "Human4620697"
+    },
+    {
+      "owner_pawn_id": "Human2013000",
+      "relation": "Parent",
+      "missing_pawn_id": "Human4528233"
+    },
+    {
+      "owner_pawn_id": "Human2697398",
+      "relation": "Spouse",
+      "missing_pawn_id": "Human4665099"
+    },
+    {
+      "owner_pawn_id": "Human2729474",
+      "relation": "ExLover",
+      "missing_pawn_id": "Human4620675"
+    },
+    {
+      "owner_pawn_id": "Human2729513",
+      "relation": "Lover",
+      "missing_pawn_id": "Human4620683"
+    },
+    {
+      "owner_pawn_id": "Human3018669",
+      "relation": "Spouse",
+      "missing_pawn_id": "Human4620675"
+    },
+    {
+      "owner_pawn_id": "Human3477218",
+      "relation": "Lover",
+      "missing_pawn_id": "Human4552651"
+    },
+    {
+      "owner_pawn_id": "Human4232734",
+      "relation": "Lover",
+      "missing_pawn_id": "Human4713761"
+    },
+    {
+      "owner_pawn_id": "Human3117161",
+      "relation": "ExLover",
+      "missing_pawn_id": "Human4599671"
+    }
+  ],
+  "repaired_rws_bytes": 76329977,
+  "repaired_zip_bytes": 7433082
+}
