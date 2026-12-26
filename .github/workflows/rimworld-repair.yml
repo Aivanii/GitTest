@@ -1,0 +1,42 @@
+name: Repair RimWorld save
+on:
+  push:
+    branches:
+      - ai/rimworld-repair-inspect
+    paths:
+      - North_Theminus_Conservative_Compact_Permadeath_v10_PHEANOX_DEAD.rws.zip
+      - tools/repair_rimworld_save.py
+      - .github/workflows/rimworld-repair.yml
+permissions:
+  contents: write
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install XML parser
+        run: python -m pip install lxml
+      - name: Repair and validate save
+        run: |
+          python tools/repair_rimworld_save.py \
+            --input North_Theminus_Conservative_Compact_Permadeath_v10_PHEANOX_DEAD.rws.zip \
+            --out-dir repaired
+      - name: Commit repaired save to inspection branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add repaired/*.rws.zip repaired/repair-report.json
+          git commit -m "Repair unresolved pawn relations in RimWorld save"
+          git push
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rimworld-repaired-save
+          path: |
+            repaired/*.rws
+            repaired/*.rws.zip
+            repaired/repair-report.json
+          if-no-files-found: error
+          retention-days: 7
